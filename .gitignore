@@ -1,0 +1,11 @@
+# Ignore large model and training output
+model/
+finetuned_model/
+results/
+logs/
+__pycache__/
+*.bin
+*.pt
+*.ckpt
+*.zip
+*.tar
